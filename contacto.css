@@ -1,0 +1,49 @@
+/* Consulta y contacto compartidos: un solo acceso fijo. */
+body{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+.consultation-offer{background:#faf6eb;border:1px solid #b99a50;border-left:3px solid #b99a50;border-radius:4px;padding:14px 16px;margin:18px 0;color:#231e14;text-align:left}
+.consultation-offer p,.home-page .consultation-offer p,.segment-copy .consultation-offer p{margin:0;color:#302718;font:14px/1.5 var(--sans,Arial,sans-serif);max-width:none}
+.consultation-offer .consultation-price{font-size:15px!important;margin-bottom:8px!important;color:#221c12!important}
+.consultation-offer .consultation-price strong{font-size:20px}
+.consultation-offer .consultation-condition{margin-bottom:7px!important;font-size:15px!important}
+.consultation-offer .consultation-explanation{font-size:13px!important}
+.whatsapp-sticky{position:fixed;z-index:60;right:24px;bottom:20px;display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:calc(100vw - 32px);min-height:54px;padding:13px 22px;background:#d9bd79;color:#111!important;border:1px solid #ad8b3c;border-radius:999px;box-shadow:0 5px 20px #0003;text-decoration:none!important;font:600 16px/1.35 var(--sans,Arial,sans-serif);animation:whatsapp-soft-pulse 3s ease-in-out infinite}
+.whatsapp-sticky svg{height:24px;width:24px;flex-shrink:0}
+.whatsapp-sticky:hover{background:#ead29a;animation:none}
+.whatsapp-sticky:focus-visible{outline:3px solid #111;outline-offset:4px;animation:none}
+@keyframes whatsapp-soft-pulse{0%,100%{box-shadow:0 5px 20px #0003,0 0 0 0 #b89a5140}50%{box-shadow:0 5px 20px #0003,0 0 0 7px #b89a5100}}
+.service-brand{color:inherit;text-decoration:none;max-width:75%}.service-brand small{display:block}
+.segment-nav>.service-brand{display:block;flex:1;max-width:calc(100% - 100px);font-size:inherit}
+.service-brand .brand-name{display:block}
+.segment-copy .service-main-cta{font-size:16px;line-height:1.45;max-width:100%;text-align:left}
+.service-accordion summary{font:26px/1.25 Georgia,serif;color:#201c16;padding:0 28px 15px 0;position:relative;cursor:pointer}
+.service-accordion summary::after{right:0;top:0}
+.service-accordion>div{padding-bottom:10px}
+.segment-copy .service-intro{font-size:17px;line-height:1.6}
+.home-page .hero h1{font-size:clamp(38px,4.2vw,61px)}
+.home-page .hero-copy .consultation-offer{margin:15px 0}
+@media(max-width:760px){
+ .whatsapp-sticky{left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:none;padding:12px 16px;font-size:15px;min-height:54px}
+ .segment-nav{padding-top:14px;padding-bottom:14px;gap:12px;min-height:76px}
+ .segment-nav .brand-name{font-size:23px}
+ .segment-nav small{font-size:11px;line-height:1.4}
+ .segment-nav>a:last-child{font-size:12px;max-width:80px;text-align:right}
+ .segment-copy{padding:27px 23px 30px}
+ .segment-copy .eyebrow{font-size:11px;margin-bottom:12px;line-height:1.4}
+ .segment-copy h1{font-size:clamp(30px,8.4vw,36px);line-height:1.12;margin:0 0 14px;letter-spacing:-.02em}
+ .segment-copy .service-intro{font-size:15px;line-height:1.55;margin:13px 0 16px}
+ .segment-copy .service-main-cta{font-size:14px;line-height:1.45;padding:12px 15px;min-height:48px}
+ .segment-copy .consultation-offer{margin:12px 0;padding:12px 13px}
+ .consultation-offer .consultation-price{font-size:14px!important;margin-bottom:6px!important}
+ .consultation-offer .consultation-price strong{font-size:18px}
+ .consultation-offer .consultation-condition{font-size:14px!important;margin-bottom:6px!important;line-height:1.45!important}
+ .consultation-offer .consultation-explanation{font-size:12px!important;line-height:1.5!important}
+ .service-detail-grid{gap:15px}
+ .service-accordion summary{font-size:24px}
+ .home-page .hero-grid{gap:18px}
+ .home-page .hero h1{font-size:32px;line-height:1.12;margin-bottom:12px}
+ .home-page .hero-copy .eyebrow{margin-bottom:12px}
+ .home-page .hero-copy>p{font-size:15px;line-height:1.5}
+ .home-page .hero-copy .consultation-offer{padding:11px 13px;margin:12px 0}
+ .hero-actions .button{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.whatsapp-sticky{animation:none}}

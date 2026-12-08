@@ -1,7 +1,7 @@
 const homeMenu = document.getElementById('navigation');
 const homeToggle = document.querySelector('[data-menu-toggle]');
 const serviceMenus = document.querySelectorAll('.nav-services');
-document.querySelectorAll('.quick-access a').forEach(link => link.addEventListener('click', () => {
+document.querySelectorAll('.whatsapp-sticky').forEach(link => link.addEventListener('click', () => {
   homeMenu?.classList.remove('is-open');
   if (homeToggle) {
     homeToggle.setAttribute('aria-expanded', 'false');

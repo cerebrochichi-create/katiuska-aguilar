@@ -17,11 +17,6 @@
 .hero-video{grid-column:2;grid-row:1;min-width:0;margin:0;align-self:start;scroll-margin-top:115px;border:1px solid #b39450;background:#111;box-shadow:0 16px 40px #1111}
 .hero-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#111;object-fit:contain}
 .hero-video figcaption{padding:10px 14px;color:#e5d3ab;font-size:12px;line-height:1.5}
-.quick-access{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:35;display:flex;width:min(470px,calc(100% - 32px));padding:6px;gap:4px;background:#111;border:1px solid #77613a;border-radius:13px;box-shadow:0 6px 25px #0004}
-.quick-access a{display:flex;align-items:center;justify-content:center;flex:1;min-width:0;min-height:46px;padding:8px 10px;color:#f8f6f0;text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap;border-radius:7px}
-.quick-access a:hover{background:#31291c}
-.quick-access .quick-whatsapp{background:#d6b66e;color:#111;flex:1.25}
-.quick-access .quick-whatsapp:hover{background:#ebd39e}
 @media(max-width:1100px){
  .home-page .nav{height:80px}
  .home-page .menu-toggle{display:block;color:#e7cd92;border:1px solid #756440;min-width:72px;min-height:44px}
@@ -42,8 +37,6 @@
  .home-page .hero h1{font-size:clamp(39px,10.8vw,60px)}
  .home-page .hero-copy .eyebrow{font-size:11px}
  .hero-video figcaption{padding:9px 12px;font-size:11px}
- .quick-access{left:0;right:0;bottom:0;transform:none;width:100%;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));border-radius:0;border-left:0;border-right:0;border-bottom:0;gap:3px}
- .quick-access a{min-height:50px;padding:8px 5px;font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){.home-page{scroll-behavior:auto}}
 
